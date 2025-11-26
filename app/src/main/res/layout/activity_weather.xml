@@ -8,7 +8,7 @@
     android:background="@color/card_background"
     android:padding="@dimen/medium_padding">
 
-    <!-- Toolbar с округлыми углами -->
+    
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
@@ -24,7 +24,7 @@
             app:title="@string/weather_title" />
     </com.google.android.material.card.MaterialCardView>
 
-    <!-- Локация -->
+    
     <TextView
         android:id="@+id/tvLocation"
         android:layout_width="match_parent"
@@ -36,7 +36,7 @@
         android:textSize="@dimen/text_large"
         android:textStyle="bold" />
 
-    <!-- Прогресс-бар -->
+    
     <ProgressBar
         android:id="@+id/progressBar"
         android:layout_width="wrap_content"
@@ -45,7 +45,7 @@
         android:layout_margin="@dimen/large_padding"
         android:visibility="gone" />
 
-    <!-- Текст ошибки -->
+  
     <TextView
         android:id="@+id/tvError"
         android:layout_width="match_parent"
@@ -57,7 +57,7 @@
         android:textSize="@dimen/text_medium"
         android:visibility="gone" />
 
-    <!-- RecyclerView с округлыми элементами -->
+ 
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="0dp"
