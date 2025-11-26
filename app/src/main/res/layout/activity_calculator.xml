@@ -7,7 +7,7 @@
     android:orientation="vertical"
     android:background="@color/card_background">
 
-    <!-- Toolbar -->
+
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
@@ -22,7 +22,7 @@
             android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
     </com.google.android.material.card.MaterialCardView>
 
-    <!-- Экран калькулятора -->
+   
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -57,7 +57,7 @@
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
 
-    <!-- Кнопки калькулятора -->
+
     <GridLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -66,7 +66,7 @@
         android:rowCount="6"
         android:padding="@dimen/small_padding">
 
-        <!-- Первый ряд -->
+     
         <Button
             android:id="@+id/btnClear"
             android:layout_width="0dp"
@@ -107,7 +107,7 @@
             android:text="@string/divide"
             android:textSize="@dimen/button_text_size" />
 
-        <!-- Второй ряд -->
+   
         <Button
             android:id="@+id/btn7"
             android:layout_width="0dp"
@@ -148,7 +148,7 @@
             android:text="@string/multiply"
             android:textSize="@dimen/button_text_size" />
 
-        <!-- Третий ряд -->
+      
         <Button
             android:id="@+id/btn4"
             android:layout_width="0dp"
@@ -189,7 +189,7 @@
             android:text="@string/subtract"
             android:textSize="@dimen/button_text_size" />
 
-        <!-- Четвертый ряд -->
+      
         <Button
             android:id="@+id/btn1"
             android:layout_width="0dp"
@@ -230,7 +230,7 @@
             android:text="@string/add"
             android:textSize="@dimen/button_text_size" />
 
-        <!-- Пятый ряд -->
+       
         <Button
             android:id="@+id/btn0"
             android:layout_width="0dp"
